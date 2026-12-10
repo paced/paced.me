@@ -13,7 +13,7 @@ importers:
         version: 5.3.0
       '@vitejs/plugin-react-swc':
         specifier: 4.3.3
-        version: 4.3.3(vite@8.4.0)
+        version: 4.3.3(vite@8.4.1)
       react:
         specifier: 19.3.1
         version: 19.3.1
@@ -25,17 +25,17 @@ importers:
         version: 5.7.0(react@19.3.1)
       vike:
         specifier: 0.4.270
-        version: 0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.0)
+        version: 0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)
       vike-react:
         specifier: 0.6.32
-        version: 0.6.32(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.0))
+        version: 0.6.32(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1))
     devDependencies:
       '@eslint/js':
         specifier: 10.0.1
         version: 10.0.1(eslint@10.16.0)
       '@trivago/prettier-plugin-sort-imports':
         specifier: 6.0.3
-        version: 6.0.3(prettier@3.10.1)
+        version: 6.0.3(prettier@3.10.2)
       '@types/react':
         specifier: 19.3.3
         version: 19.3.3
@@ -55,8 +55,8 @@ importers:
         specifier: ^17.0.0
         version: 17.15.0
       prettier:
-        specifier: 3.10.1
-        version: 3.10.1
+        specifier: 3.10.2
+        version: 3.10.2
       typescript:
         specifier: 5.9.3
         version: 5.9.3
@@ -64,8 +64,8 @@ importers:
         specifier: 8.74.0
         version: 8.74.0(eslint@10.16.0)(typescript@5.9.3)
       vite:
-        specifier: 8.4.0
-        version: 8.4.0
+        specifier: 8.4.1
+        version: 8.4.1
 
 packages:
 
@@ -1490,8 +1490,8 @@ packages:
     resolution: {integrity: sha512-vkcDPrRZo1QZLbn5RLGPpg/WmIQ65qoWWhcGKf/b5eplkkarX0m9z8ppCat4mlOqUsWpyNuYgO3VRyrYHSzX5g==}
     engines: {node: '>= 0.8.0'}
 
-  prettier@3.10.1:
-    resolution: {integrity: sha512-70vp3ZUYoPlFbF9uiTdXHUUCGEIp7d4+6p+8DYbkm2jP7x/3i/paXVF6dopSI3zd/CEitrZN1rc4i85xWmmXlg==}
+  prettier@3.10.2:
+    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -1762,8 +1762,8 @@ packages:
     peerDependencies:
       vite: '>=7'
 
-  vite@8.4.0:
-    resolution: {integrity: sha512-X2nUJg+9cutlz3hzqyO6p+WTwk9H257DjwAEf9EQYUFrQbDItmetadi9gYmb+l7VDy4r3VXLUnmLTwuPmzejDw==}
+  vite@8.4.1:
+    resolution: {integrity: sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2220,7 +2220,7 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@trivago/prettier-plugin-sort-imports@6.0.3(prettier@3.10.1)':
+  '@trivago/prettier-plugin-sort-imports@6.0.3(prettier@3.10.2)':
     dependencies:
       '@babel/generator': 7.29.17
       '@babel/parser': 7.29.17
@@ -2230,7 +2230,7 @@ snapshots:
       lodash-es: 4.18.1
       minimatch: 11.0.10
       parse-imports-exports: 0.2.4
-      prettier: 3.10.1
+      prettier: 3.10.2
     transitivePeerDependencies:
       - supports-color
 
@@ -2339,35 +2339,35 @@ snapshots:
       '@typescript-eslint/types': 8.74.0
       eslint-visitor-keys: 5.0.1
 
-  '@universal-deploy/netlify@0.2.5(srvx@1.0.8)(vite@8.4.0)':
+  '@universal-deploy/netlify@0.2.5(srvx@1.0.8)(vite@8.4.1)':
     dependencies:
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
-      vite: 8.4.0
+      vite: 8.4.1
     transitivePeerDependencies:
       - srvx
 
-  '@universal-deploy/node@0.1.15(vite@8.4.0)':
+  '@universal-deploy/node@0.1.15(vite@8.4.1)':
     dependencies:
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
       magic-string: 0.30.21
       srvx: 1.0.8
     optionalDependencies:
-      vite: 8.4.0
+      vite: 8.4.1
 
   '@universal-deploy/store@0.3.0(srvx@1.0.8)':
     optionalDependencies:
       srvx: 1.0.8
 
-  '@universal-deploy/vite@0.2.3(srvx@1.0.8)(vite@8.4.0)':
+  '@universal-deploy/vite@0.2.3(srvx@1.0.8)(vite@8.4.1)':
     dependencies:
-      '@universal-deploy/netlify': 0.2.5(srvx@1.0.8)(vite@8.4.0)
-      '@universal-deploy/node': 0.1.15(vite@8.4.0)
+      '@universal-deploy/netlify': 0.2.5(srvx@1.0.8)(vite@8.4.1)
+      '@universal-deploy/node': 0.1.15(vite@8.4.1)
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
       '@universal-middleware/express': 0.6.2(srvx@1.0.8)
       magic-string: 0.30.21
       rou3: 1.0.0
     optionalDependencies:
-      vite: 8.4.0
+      vite: 8.4.1
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -2415,11 +2415,11 @@ snapshots:
       - hono
       - srvx
 
-  '@vitejs/plugin-react-swc@4.3.3(vite@8.4.0)':
+  '@vitejs/plugin-react-swc@4.3.3(vite@8.4.1)':
     dependencies:
       '@rolldown/pluginutils': 1.1.1
       '@swc/core': 1.16.30
-      vite: 8.4.0
+      vite: 8.4.1
     transitivePeerDependencies:
       - '@swc/helpers'
 
@@ -3313,7 +3313,7 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier@3.10.1: {}
+  prettier@3.10.2: {}
 
   prop-types@15.8.1:
     dependencies:
@@ -3664,14 +3664,14 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vike-react@0.6.32(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.0)):
+  vike-react@0.6.32(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-streaming: 0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      vike: 0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.0)
+      vike: 0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)
 
-  vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.0):
+  vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1):
     dependencies:
       '@babel/core': 7.29.17
       '@babel/types': 7.29.17
@@ -3680,7 +3680,7 @@ snapshots:
       '@brillout/picocolors': 1.0.31
       '@brillout/vite-plugin-server-entry': 0.7.24
       '@universal-deploy/store': 0.3.0(srvx@1.0.8)
-      '@universal-deploy/vite': 0.2.3(srvx@1.0.8)(vite@8.4.0)
+      '@universal-deploy/vite': 0.2.3(srvx@1.0.8)(vite@8.4.1)
       '@universal-middleware/core': 0.7.2(srvx@1.0.8)
       '@universal-middleware/node': 0.2.9(srvx@1.0.8)
       cac: 6.7.14
@@ -3694,10 +3694,10 @@ snapshots:
       sirv: 3.0.2
       source-map-support: 0.5.21
       tinyglobby: 0.2.17
-      vite-plugin-wrapper: 0.1.1(vite@8.4.0)
+      vite-plugin-wrapper: 0.1.1(vite@8.4.1)
     optionalDependencies:
       react-streaming: 0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      vite: 8.4.0
+      vite: 8.4.1
     transitivePeerDependencies:
       - '@cloudflare/workers-types'
       - '@hattip/core'
@@ -3710,11 +3710,11 @@ snapshots:
       - srvx
       - supports-color
 
-  vite-plugin-wrapper@0.1.1(vite@8.4.0):
+  vite-plugin-wrapper@0.1.1(vite@8.4.1):
     dependencies:
-      vite: 8.4.0
+      vite: 8.4.1
 
-  vite@8.4.0:
+  vite@8.4.1:
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
