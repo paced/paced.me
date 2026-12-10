@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fontsource/rubik':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@vitejs/plugin-react-swc':
         specifier: 4.3.3
         version: 4.3.3(vite@8.4.1)
@@ -24,11 +24,11 @@ importers:
         specifier: 5.7.0
         version: 5.7.0(react@19.3.1)
       vike:
-        specifier: 0.4.270
-        version: 0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)
+        specifier: 0.4.271
+        version: 0.4.271(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)
       vike-react:
-        specifier: 0.6.32
-        version: 0.6.32(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1))
+        specifier: 0.6.33
+        version: 0.6.33(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.271(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1))
     devDependencies:
       '@eslint/js':
         specifier: 10.0.1
@@ -193,8 +193,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fontsource/rubik@5.3.0':
-    resolution: {integrity: sha512-Nks2mn7vlE1jZVHuVgoKU2Ejqjvd+GJzLRdraCjo1xc79oo7O6vJ8pcvSfmKPGX3/Ln7nt09XWFzPeu2jWf0xQ==}
+  '@fontsource/rubik@5.3.1':
+    resolution: {integrity: sha512-QU6umDA1tqXYF9ryLhGa7VzA2BIV6fsALfEICmj4B89N+x4cT9utW07gm1JE0raPl3FqPfbnrXoLUGEKNaiksA==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1737,15 +1737,15 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  vike-react@0.6.32:
-    resolution: {integrity: sha512-UMiubZXhdW2lzltzdaQNWioLIOKF5DMHDF5e+iccow05RSToy6Xaj32MsmFZygUZDR80NzSQdf+Yp85GfWjppw==}
+  vike-react@0.6.33:
+    resolution: {integrity: sha512-BbhjOmy2vqIaX6/lxQrPGKKZFHtkM6ogT1mNadGsuzxIHE6abKlMar1MHQ7DC4RKzjjTuIvW3Z3OLS1v8TaO8A==}
     peerDependencies:
       react: '>=19'
       react-dom: '>=19'
-      vike: '>=0.4.250'
+      vike: '>=0.4.271'
 
-  vike@0.4.270:
-    resolution: {integrity: sha512-gRzXeQeIqTBYwUTx81y7UHduh8jAE4rCGaIYnJGNe9LrUMqdg1PYI6Uf3tZellGuuv9BDrUqsNURFS9mrsNzdQ==}
+  vike@0.4.271:
+    resolution: {integrity: sha512-ZT/jUs8S7JLFdSUln2Qy3tEwn7N2sgULH75HQCBmf9AtiOrTTOf1ZyMNogHNXKpCiphcpQPEOZQYjzYqpaNOUw==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -2005,7 +2005,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource/rubik@5.3.0': {}
+  '@fontsource/rubik@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
@@ -3664,14 +3664,14 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vike-react@0.6.32(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)):
+  vike-react@0.6.33(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.271(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-streaming: 0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      vike: 0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)
+      vike: 0.4.271(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1)
 
-  vike@0.4.270(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1):
+  vike@0.4.271(react-streaming@0.4.28(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.8)(vite@8.4.1):
     dependencies:
       '@babel/core': 7.29.17
       '@babel/types': 7.29.17
