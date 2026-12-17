@@ -24,11 +24,11 @@ importers:
         specifier: 5.7.0
         version: 5.7.0(react@19.3.1)
       vike:
-        specifier: 0.4.271
-        version: 0.4.271(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1)
+        specifier: 0.5.1
+        version: 0.5.1(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1)
       vike-react:
-        specifier: 0.6.33
-        version: 0.6.33(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.271(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1))
+        specifier: 0.6.35
+        version: 0.6.35(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.5.1(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1))
     devDependencies:
       '@eslint/js':
         specifier: 10.0.1
@@ -1730,15 +1730,15 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  vike-react@0.6.33:
-    resolution: {integrity: sha512-BbhjOmy2vqIaX6/lxQrPGKKZFHtkM6ogT1mNadGsuzxIHE6abKlMar1MHQ7DC4RKzjjTuIvW3Z3OLS1v8TaO8A==}
+  vike-react@0.6.35:
+    resolution: {integrity: sha512-qcazxE76ELqEnfTrszPvhIM8+sXAdCWD6Hji506iJklAYnGmt9PNDRAmp9VvTgo05hJxBZj90aH7SV5OM6pVNg==}
     peerDependencies:
       react: '>=19'
       react-dom: '>=19'
-      vike: '>=0.4.271'
+      vike: '>=0.5.0'
 
-  vike@0.4.271:
-    resolution: {integrity: sha512-ZT/jUs8S7JLFdSUln2Qy3tEwn7N2sgULH75HQCBmf9AtiOrTTOf1ZyMNogHNXKpCiphcpQPEOZQYjzYqpaNOUw==}
+  vike@0.5.1:
+    resolution: {integrity: sha512-/R/7ksfZpmssHxVTJ6Xwbj8n4NlqVz5EIxSi4xUxmgZkBYONQ9ObjL/KKFiPsEaZ1zP75yY3VOBahQ4mkNLr7Q==}
     engines: {node: '>=20.19.0'}
     hasBin: true
     peerDependencies:
@@ -3649,14 +3649,14 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  vike-react@0.6.33(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.4.271(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1)):
+  vike-react@0.6.35(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vike@0.5.1(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1)):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-streaming: 0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      vike: 0.4.271(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1)
+      vike: 0.5.1(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1)
 
-  vike@0.4.271(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1):
+  vike@0.5.1(react-streaming@0.4.29(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(srvx@1.0.10)(vite@8.4.1):
     dependencies:
       '@babel/core': 7.29.19
       '@babel/types': 7.29.18
